@@ -38,3 +38,8 @@ img{height:auto;max-width:100%;}
 .product-card .photo img{width:100%;height:100%;object-fit:contain;}
 .hero-card img{width:100%;height:auto;aspect-ratio:4/4;object-fit:cover;}
 @media(max-width:850px){.product-layout{grid-template-columns:minmax(0,1fr);}}
+
+.thumbs{grid-template-columns:repeat(3,100px);gap:10px}
+.thumb-frame{width:100px;height:100px;overflow:hidden;border-radius:14px;background:var(--cream)}
+.thumb-frame img{display:block;width:100%;height:100%;max-width:none;object-fit:cover;transform:scale(1.8)}
+.thumb-frame--less-zoom img{transform:scale(1)}
