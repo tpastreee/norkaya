@@ -1,0 +1,23 @@
+NORKAYA — VERSION OPTIMISÉE (IMAGES ET CHARGEMENT)
+
+Modifications réalisées :
+- Conversion des images du site en WebP avec redimensionnement adapté.
+- Extraction des 4 images Base64 intégrées dans index.html vers des fichiers WebP séparés.
+- Réduction du poids de index.html d'environ 946 Ko à 54 Ko.
+- Ajout des dimensions intrinsèques width/height aux images pour limiter les décalages de mise en page (CLS).
+- Chargement prioritaire de l'image principale de la page d'accueil.
+- Chargement différé des images secondaires.
+- Préchargement non bloquant de la feuille de style Snipcart.
+- Ajout de preconnect et display=swap pour Google Fonts.
+- Correction d'un chemin d'image produit incomplet sur une page savon.
+
+À FAIRE AVANT PUBLICATION :
+1. Conserver une copie du dépôt GitHub actuel.
+2. Remplacer les fichiers du dépôt par le contenu de cette archive (le dossier norkaya-main).
+3. Vérifier la page d'accueil, les pages produits, le panier et le paiement Snipcart sur mobile et ordinateur.
+4. Relancer PageSpeed Insights en mobile et ordinateur.
+
+IMPORTANT :
+- Les scores PageSpeed ne peuvent pas être garantis sans un nouveau test en ligne.
+- Le fonctionnement du panier et du paiement doit être testé après déploiement.
+- Les scripts Google Tag Manager / Analytics et Snipcart n'ont pas été supprimés ni modifiés dans leur logique.
