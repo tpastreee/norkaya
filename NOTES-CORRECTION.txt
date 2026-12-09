@@ -1,0 +1,5 @@
+Correction de la version optimisée :
+- Conversion WebP régénérée depuis les images originales, avec conservation de la transparence PNG.
+- Galerie produit contrainte en largeur et affichage des photos sans recadrage forcé.
+- Grille produit corrigée pour éviter les débordements de largeur.
+- Les pages, textes, prix, liens Snipcart, CNAME et scripts sont conservés.
