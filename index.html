@@ -76,7 +76,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <meta property="og:url" content="https://norkaya.fr/">
     <meta property="og:locale" content="fr_FR">
 
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdn.snipcart.com">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
 
     <style>
         :root {
@@ -85,6 +88,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             --text-dark: #2B1810;
             --text-light: #F7EDE2;
             --accent-warm: #C4956A;
+            --accent-text: #76502F;
             --accent-sage: #9DB4A0;
             --accent-rose: #D4A0A0;
             --white: #ffffff;
@@ -286,7 +290,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             font-size: 0.75rem;
             letter-spacing: 5px;
             text-transform: uppercase;
-            color: var(--accent-warm);
+            color: var(--accent-text);
             margin-bottom: 20px;
         }
 
@@ -341,7 +345,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         .value-item p {
             font-size: 0.85rem;
             line-height: 1.6;
-            color: #8B7D74;
+            color: #6B5B50;
             font-weight: 300;
         }
 
@@ -424,7 +428,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             font-size: 0.75rem;
             letter-spacing: 5px;
             text-transform: uppercase;
-            color: var(--accent-warm);
+            color: var(--accent-text);
             margin-bottom: 15px;
         }
 
@@ -501,7 +505,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             font-size: 0.75rem;
             letter-spacing: 5px;
             text-transform: uppercase;
-            color: var(--accent-warm);
+            color: var(--accent-text);
             margin-bottom: 16px;
         }
 
@@ -516,7 +520,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
         .produit-fiche-title em {
             font-style: italic;
-            color: var(--accent-warm);
+            color: var(--accent-text);
         }
 
         .produit-fiche-intro {
@@ -551,14 +555,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             align-items: center;
             justify-content: center;
             text-align: center;
-            color: var(--accent-warm);
+            color: var(--accent-text);
             font-size: 0.85rem;
             line-height: 1.6;
         }
 
         .photo-placeholder small {
             display: block;
-            color: #9A8070;
+            color: #6B5B50;
             font-size: 0.75rem;
             margin-top: 4px;
         }
@@ -632,7 +636,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         .fiche-tip {
             margin-top: 12px;
             font-style: italic;
-            color: var(--accent-warm);
+            color: var(--accent-text);
             font-size: 0.9rem;
         }
 
@@ -661,7 +665,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         }
 
         .detail-label {
-            color: var(--accent-warm);
+            color: var(--accent-text);
             font-weight: 400;
             letter-spacing: 1px;
             min-width: 100px;
@@ -688,7 +692,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             font-family: 'Cormorant Garamond', serif;
             font-style: italic;
             font-size: 1rem;
-            color: var(--accent-warm);
+            color: var(--accent-text);
             padding: 14px;
             border: 1px solid var(--accent-warm);
             border-radius: 4px;
@@ -708,11 +712,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             border-radius: 4px;
         }
 
-        .cta-notif:hover { background: var(--accent-warm); }
+        .cta-notif:hover { background: var(--accent-text); }
 
         .fiche-seo {
             font-size: 0.75rem;
-            color: #C8B8A8;
+            color: #6B5B50;
             font-weight: 300;
             line-height: 1.6;
             text-align: center;
@@ -784,7 +788,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         .thumb img { width: 100%; height: 100%; object-fit: cover; }
         .fiche-badge {
             font-size: 0.75rem; letter-spacing: 3px;
-            text-transform: uppercase; color: var(--accent-warm);
+            text-transform: uppercase; color: var(--accent-text);
             margin-bottom: 12px;
         }
         .fiche-titre {
@@ -793,10 +797,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             color: var(--text-dark); line-height: 1.2;
             margin-bottom: 12px;
         }
-        .fiche-titre em { font-style: italic; color: var(--accent-warm); }
+        .fiche-titre em { font-style: italic; color: var(--accent-text); }
         .fiche-avis { display: flex; align-items: center; gap: 10px; margin-bottom: 16px; }
-        .etoiles { color: var(--accent-warm); font-size: 1rem; }
-        .avis-count { font-size: 0.85rem; color: #9A8070; }
+        .etoiles { color: var(--accent-text); font-size: 1rem; }
+        .avis-count { font-size: 0.85rem; color: #6B5B50; }
         .fiche-tags-line {
             display: flex; gap: 8px; flex-wrap: wrap;
             margin-bottom: 20px;
@@ -820,7 +824,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             font-size: 2rem; font-weight: 600;
             color: var(--text-dark);
         }
-        .fiche-format { font-size: 0.85rem; color: #9A8070; }
+        .fiche-format { font-size: 0.85rem; color: #6B5B50; }
         .fiche-cta-btn {
             display: block; background: var(--bg-dark);
             color: var(--text-light); text-align: center;
@@ -829,7 +833,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             text-transform: uppercase; border-radius: 4px;
             margin-bottom: 24px; transition: background 0.3s;
         }
-        .fiche-cta-btn:hover { background: var(--accent-warm); }
+        .fiche-cta-btn:hover { background: var(--accent-text); }
         .fiche-accordeons { display: flex; flex-direction: column; gap: 0; }
         .accordeon {
             border-top: 1px solid #F0E8DC;
@@ -842,7 +846,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             list-style: none; display: flex;
             justify-content: space-between; align-items: center;
         }
-        .accordeon summary::after { content: '+'; color: var(--accent-warm); }
+        .accordeon summary::after { content: '+'; color: var(--accent-text); }
         .accordeon[open] summary::after { content: '−'; }
         .accordeon p, .accordeon ul {
             margin-top: 12px; font-size: 0.85rem;
@@ -852,7 +856,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         .accordeon ul { list-style: none; display: flex; flex-direction: column; gap: 6px; padding-left: 4px; }
         .fiche-seo {
             margin-top: 24px; font-size: 0.72rem;
-            color: #C8B8A8; line-height: 1.6;
+            color: #6B5B50; line-height: 1.6;
         }
         @media (max-width: 600px) {
             .produit-fiche-inner { grid-template-columns: 1fr; gap: 32px; }
@@ -870,7 +874,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             font-size: 0.7rem;
             letter-spacing: 5px;
             text-transform: uppercase;
-            color: var(--accent-warm);
+            color: var(--accent-text);
             margin-bottom: 16px;
         }
 
@@ -888,7 +892,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             font-style: italic;
             font-weight: 400;
             font-size: 1.6rem;
-            color: #C4956A;
+            color: var(--accent-text);
             margin-bottom: 48px;
         }
 
@@ -947,19 +951,19 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
         .social-handle {
             font-size: 12px;
-            color: #9a7a5a;
+            color: #6B5B50;
             font-weight: 300;
             margin-top: 1px;
         }
 
         .social-arrow {
-            color: var(--accent-warm);
+            color: var(--accent-text);
             font-size: 18px;
         }
 
         .footer-copy {
             font-size: 0.7rem;
-            color: #9a7a5a;
+            color: #6B5B50;
             font-weight: 300;
             letter-spacing: 2px;
             text-transform: uppercase;
@@ -1074,17 +1078,43 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 }
 </style>
 <meta name="p:domain_verify" content="5ee511cbd6aefa41ecb30d54ecd0100b"/>
-<link rel="stylesheet" href="https://cdn.snipcart.com/themes/v3.9.0/default/snipcart.css" />
 </head>
 <body>
 <script>
   window.SnipcartSettings = {
     publicApiKey: "M2YzOThkMTktNDM0Zi00YTM0LWJjNTEtMzczYzIyNGFjMWY1NjM5MTk3MTE1MzkxOTEyMzY0",
-    loadStrategy: "immediate"
+    version: "3.9.0",
+    loadStrategy: "on-user-interaction"
   };
-</script>
-<script async
-  src="https://cdn.snipcart.com/themes/v3.9.0/default/snipcart.js">
+
+  (function () {
+    const settings = window.SnipcartSettings;
+    const events = ["focus", "mouseover", "touchmove", "scroll", "keydown"];
+    let loading = false;
+
+    function loadSnipcart() {
+      if (loading) return;
+      loading = true;
+      events.forEach(event => document.removeEventListener(event, loadSnipcart));
+
+      const cart = document.getElementById("snipcart");
+      if (cart) cart.dataset.apiKey = settings.publicApiKey;
+
+      const assets = `https://cdn.snipcart.com/themes/v${settings.version}/default`;
+      const stylesheet = document.createElement("link");
+      stylesheet.rel = "stylesheet";
+      stylesheet.href = `${assets}/snipcart.css`;
+      document.head.appendChild(stylesheet);
+
+      const script = document.createElement("script");
+      script.async = true;
+      script.src = `${assets}/snipcart.js`;
+      document.head.appendChild(script);
+    }
+
+    events.forEach(event => document.addEventListener(event, loadSnipcart, { once: true, passive: true }));
+    window.setTimeout(loadSnipcart, 2750);
+  })();
 </script>
 <div hidden id="snipcart"></div>
       <featured-payment-methods>
@@ -1136,7 +1166,15 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <!-- HERO PLEIN ECRAN - Style affiche -->
     <section class="hero">
         <div class="hero-image-bg">
-            <img src="images/visages-paysage.webp" alt="Terra Kaya - Beauté naturelle inclusive">
+            <img
+                src="images/visages-paysage-2000.jpg"
+                srcset="images/visages-paysage-1200.jpg 1200w, images/visages-paysage-2000.jpg 2000w"
+                sizes="100vw"
+                width="2000"
+                height="1333"
+                fetchpriority="high"
+                decoding="async"
+                alt="Terra Kaya - Beauté naturelle inclusive">
         </div>
         <div class="hero-overlay"></div>
         <div class="hero-content">
@@ -1164,12 +1202,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             <!-- COLONNE GAUCHE : Photos -->
             <div class="fiche-galerie">
                 <div class="fiche-photo-main">
-                    <img src="images/Pot-terra-kaya.webp" alt="Beurre de mangue Terra Kaya">
+                    <img src="images/Pot-terra-kaya.webp" width="1024" height="1536" loading="lazy" decoding="async" alt="Beurre de mangue Terra Kaya">
                 </div>
                 <div class="fiche-photo-thumbs">
-                    <div class="thumb active"><img src="images/pot.webp" alt="Beurre de mangue pot"></div>
-                    <div class="thumb"><img src="images/index-inline-1.webp" alt="Application peau"></div>
-                    <div class="thumb"><img src="images/index-inline-3.webp" alt="Soin cheveux"></div>
+                    <div class="thumb active"><img src="images/pot.webp" width="1024" height="1536" loading="lazy" decoding="async" alt="Beurre de mangue pot"></div>
+                    <div class="thumb"><img src="images/index-inline-1.webp" width="920" height="1059" loading="lazy" decoding="async" alt="Application peau"></div>
+                    <div class="thumb"><img src="images/index-inline-3.webp" width="2000" height="1335" loading="lazy" decoding="async" alt="Soin cheveux"></div>
                 </div>
             </div>
 
@@ -1396,7 +1434,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     font-size: 0.7rem;
     letter-spacing: 5px;
     text-transform: uppercase;
-    color: #C4956A;
+    color: var(--accent-text);
     margin-bottom: 12px;
 }
 
@@ -1409,7 +1447,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 }
 
 .avis-header p {
-    color: #9a7a5a;
+    color: #6B5B50;
     font-size: 0.9rem;
 }
 
@@ -1435,7 +1473,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 }
 
 .avis-stars {
-    color: #C4956A;
+    color: var(--accent-text);
     font-size: 1rem;
     margin-bottom: 14px;
     letter-spacing: 2px;
@@ -1458,7 +1496,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 .avis-card span {
     display: block;
     margin-top: 18px;
-    color: #C4956A;
+    color: var(--accent-text);
     font-size: 0.78rem;
     letter-spacing: 2px;
     text-transform: uppercase;
@@ -1483,7 +1521,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     top: 0;
     left: 0;
     right: 0;
-    z-index: 1000;
+    z-index: 10;
     height: 64px;
     padding: 0 40px;
     display: flex;
@@ -1511,7 +1549,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 .nav-logo em {
     font-style: italic;
-    color: #C4956A;
+    color: var(--accent-text);
 }
 
 .nav-menu {
@@ -1530,7 +1568,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 }
 
 .nav-menu a:hover {
-    color: #C4956A;
+    color: var(--accent-text);
 }
 
 .nav-cart {
@@ -1710,7 +1748,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </style>
     <footer>
     <div class="footer-label">Norkaya</div>
-    <div class="footer-brand">Terra <em style="font-style:italic;color:#C4956A;">Kaya</em></div>
+    <div class="footer-brand">Terra <em style="font-style:italic;color:var(--accent-text);">Kaya</em></div>
     <div class="footer-tagline">des soins naturels, soigneusement sélectionnés</div>
 
     <div class="footer-socials">
@@ -1735,23 +1773,23 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
     <div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;max-width:920px;margin:0 auto 36px;text-align:left;">
         <div>
-            <p style="font-size:0.72rem;letter-spacing:3px;text-transform:uppercase;color:#C4956A;margin-bottom:12px;">Boutique</p>
+            <p style="font-size:0.72rem;letter-spacing:3px;text-transform:uppercase;color:var(--accent-text);margin-bottom:12px;">Boutique</p>
             <a href="index.html#produit" style="display:block;color:#6B5B50;text-decoration:none;font-size:0.85rem;margin-bottom:8px;">Beurre de mangue</a>
             <a href="quesiah.html" style="display:block;color:#6B5B50;text-decoration:none;font-size:0.85rem;margin-bottom:8px;">Savons Koto</a>
         </div>
         <div>
-            <p style="font-size:0.72rem;letter-spacing:3px;text-transform:uppercase;color:#C4956A;margin-bottom:12px;">Norkaya</p>
+            <p style="font-size:0.72rem;letter-spacing:3px;text-transform:uppercase;color:var(--accent-text);margin-bottom:12px;">Norkaya</p>
             <a href="about.html" style="display:block;color:#6B5B50;text-decoration:none;font-size:0.85rem;margin-bottom:8px;">À propos</a>
             <a href="contact.html" style="display:block;color:#6B5B50;text-decoration:none;font-size:0.85rem;margin-bottom:8px;">Contact</a>
             <a href="faq.html" style="display:block;color:#6B5B50;text-decoration:none;font-size:0.85rem;margin-bottom:8px;">FAQ</a>
         </div>
         <div>
-            <p style="font-size:0.72rem;letter-spacing:3px;text-transform:uppercase;color:#C4956A;margin-bottom:12px;">Commandes</p>
+            <p style="font-size:0.72rem;letter-spacing:3px;text-transform:uppercase;color:var(--accent-text);margin-bottom:12px;">Commandes</p>
             <a href="livraison-points-de-vente.html" style="display:block;color:#6B5B50;text-decoration:none;font-size:0.85rem;margin-bottom:8px;">Livraison & Points de vente</a>
             <a href="retours-remboursements.html" style="display:block;color:#6B5B50;text-decoration:none;font-size:0.85rem;margin-bottom:8px;">Retours & remboursements</a>
         </div>
         <div>
-            <p style="font-size:0.72rem;letter-spacing:3px;text-transform:uppercase;color:#C4956A;margin-bottom:12px;">Légal</p>
+            <p style="font-size:0.72rem;letter-spacing:3px;text-transform:uppercase;color:var(--accent-text);margin-bottom:12px;">Légal</p>
             <a href="mentions-legales.html" style="display:block;color:#6B5B50;text-decoration:none;font-size:0.85rem;margin-bottom:8px;">Mentions légales</a>
             <a href="cgv.html" style="display:block;color:#6B5B50;text-decoration:none;font-size:0.85rem;margin-bottom:8px;">CGV</a>
             <a href="confidentialite.html" style="display:block;color:#6B5B50;text-decoration:none;font-size:0.85rem;margin-bottom:8px;">Confidentialité</a>
