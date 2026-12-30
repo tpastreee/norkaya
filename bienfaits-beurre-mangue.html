@@ -751,8 +751,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe>
 
   .site-nav-links a.active { color: #C4956A; }
 
-  body { padding-top: 64px; }
-
   /* ── FOOTER NORKAYA ───────────────────────── */
   .site-footer {
     background: #2B1810;
@@ -814,36 +812,40 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe>
 
 </style>
 <link rel="stylesheet" href="https://cdn.snipcart.com/themes/v3.5.0/default/snipcart.css" />
-</head>
-  <script>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/navigation.css">
+<script>
 window.SnipcartSettings = {
   publicApiKey: "M2YzOThkMTktNDM0Zi00YTM0LWJjNTEtMzczYzIyNGFjMWY1NjM5MTk3MTE1MzkxOTEyMzY0"
 };
 </script>
 
 <script async src="https://cdn.snipcart.com/themes/v3.5.0/default/snipcart.js"></script>
-
-<div hidden id="snipcart"></div>
+</head>
 <body>
+<div hidden id="snipcart"></div>
 <!-- Google Tag Manager (noscript) -->
 <noscript>
 <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PH9DFBB4"
 height="0" width="0" style="display:none;visibility:hidden"></iframe>
 </noscript>
 <!-- End Google Tag Manager (noscript) -->
-<nav class="site-nav">
-  <a href="index.html" class="site-nav-logo">Terra <em>Kaya</em></a>
-  <div class="site-nav-links">
-    <a href="index.html">Accueil</a>
-    <a href="index.html#produit">Beurre de mangue</a>
-    <a href="quesiah.html">Savons Koto</a>
-    <a href="bienfaits-beurre-mangue.html" class="active">Bienfaits</a>
-    <a href="about.html">À propos</a>
-  </div>
-  <a href="#" class="snipcart-checkout" style="text-decoration:none;color:inherit;">
-    🛒 <span class="snipcart-items-count">0</span>
-</a>
+<nav class="main-nav">
+    <a href="index.html" class="nav-logo">Norkaya</a>
+    <button type="button" class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false" onclick="toggleMenu()">☰</button>
+    <div class="nav-menu" id="navMenu">
+        <a href="index.html">Accueil</a>
+        <a href="index.html#produit">Beurre de mangue</a>
+        <a href="quesiah.html">Savons Koto</a>
+        <a href="bienfaits-beurre-mangue.html">Bienfaits</a>
+        <a href="conseils.html">Conseils</a>
+        <a href="about.html">À propos</a>
+        <a href="contact.html">Contact</a>
+        <a href="#" class="snipcart-checkout nav-cart">🛒 Panier <span class="snipcart-items-count">0</span></a>
+    </div>
 </nav>
+<div class="nav-spacer"></div>
+<div class="shipping-marquee"><span>Livraison offerte dès 20 € d’achat</span></div>
 <!-- ── HERO ── -->
 <section class="hero">
   <p class="hero-eyebrow">Terra Kaya · Norkaya · Produit au nord Bénin</p>
@@ -1311,7 +1313,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe>
 
   <div class="site-footer-copy">© 2026 Norkaya — Terra Kaya · Tous droits réservés</div>
 </footer>
-</body>
+<script src="js/main.js"></script>
 <script>
   const sections = ['peau','cheveux','bebe','grossesse','sport'];
   const links = {};
@@ -1333,4 +1335,5 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe>
     if (el) observer.observe(el);
   });
 </script>
+</body>
 </html>

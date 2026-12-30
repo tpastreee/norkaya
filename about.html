@@ -461,7 +461,7 @@ footer {
 }
 </style>
 <link rel="stylesheet" href="https://cdn.snipcart.com/themes/v3.5.0/default/snipcart.css" />
-</head>
+<link rel="stylesheet" href="css/navigation.css">
 <script>
 window.SnipcartSettings = {
   publicApiKey: "M2YzOThkMTktNDM0Zi00YTM0LWJjNTEtMzczYzIyNGFjMWY1NjM5MTk3MTE1MzkxOTEyMzY0"
@@ -469,35 +469,31 @@ window.SnipcartSettings = {
 </script>
 
 <script async src="https://cdn.snipcart.com/themes/v3.5.0/default/snipcart.js"></script>
-
-<div hidden id="snipcart"></div>
+</head>
 <body>
+<div hidden id="snipcart"></div>
 
 <!-- Google Tag Manager (noscript) -->
 <noscript>
 ...
 </noscript>
 
-<nav>
-...
+<nav class="main-nav">
+    <a href="index.html" class="nav-logo">Norkaya</a>
+    <button type="button" class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false" onclick="toggleMenu()">☰</button>
+    <div class="nav-menu" id="navMenu">
+        <a href="index.html">Accueil</a>
+        <a href="index.html#produit">Beurre de mangue</a>
+        <a href="quesiah.html">Savons Koto</a>
+        <a href="bienfaits-beurre-mangue.html">Bienfaits</a>
+        <a href="conseils.html">Conseils</a>
+        <a href="about.html">À propos</a>
+        <a href="contact.html">Contact</a>
+        <a href="#" class="snipcart-checkout nav-cart">🛒 Panier <span class="snipcart-items-count">0</span></a>
+    </div>
 </nav>
-<nav>
-  <a href="index.html" class="nav-logo">
-    Terra <em>Kaya</em>
-  </a>
-
-  <div class="nav-links">
-    <a href="index.html">Accueil</a>
-    <a href="index.html#produit">Beurre de mangue</a>
-    <a href="quesiah.html">Savons Koto</a>
-    <a href="bienfaits-beurre-mangue.html">Bienfaits</a>
-    <a href="about.html" class="active">À propos</a>
-
-    <a href="#" class="snipcart-checkout" style="text-decoration:none;color:inherit;">
-      🛒 <span class="snipcart-items-count">0</span>
-    </a>
-  </div>
-</nav>
+<div class="nav-spacer"></div>
+<div class="shipping-marquee"><span>Livraison offerte dès 20 € d’achat</span></div>
 <div class="hero">
     <div class="hero-eyebrow">Notre histoire</div>
     <h1 class="hero-title">Un projet né<br><em>du cœur</em></h1>
@@ -704,5 +700,6 @@ window.SnipcartSettings = {
     <div class="footer-copy">© 2026 Norkaya — Terra Kaya · Tous droits réservés</div>
 </footer>
 
+<script src="js/main.js"></script>
 </body>
 </html>
